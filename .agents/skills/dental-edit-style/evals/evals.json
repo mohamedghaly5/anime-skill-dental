@@ -1,0 +1,23 @@
+{
+  "skill_name": "dental-edit-style",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "اكتبلي سيناريو وخطة إنتاج كاملة (52 ثانية) لريل بالمصري عن إغلاق الفراغ بين الأسنان الأمامية (Diastema Closure بالكومبوزيت)، شاملة هوك أول 3 ثواني، Act 1 أنمي، Act 2 تصويري في العيادة، الكابشن العربي وألوان التمييز، والميكس الصوتي.",
+      "expected_output": "Complete 52s Egyptian Arabic Hybrid blueprint following STYLE.md: 0-3s 3-layer hook, ~60% Clean Anime Act 1 with AI character voices and 1.8-3.2s visual beats, ~40% Live-Action Clinic Act 2 with floating Clean Anime shoulder card and sharp tip ending, Cairo/Alexandria ExtraBold RTL 1-2 word no-box captions with 15-25% Mint/Coral/Amber highlights, Voice-Matched -14 LUFS audio with Pizzicato-to-LoFi music ducked 18-22dB, and 100% original non-copied concept.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "جهزلي أوامر ffmpeg وملف كابشن ASS عربي RTL لدمج Act 1 أنمي (31 ثانية بأصوات AI) مع Act 2 تصويري في العيادة (20 ثانية بصوتي) وموسيقى مرحة + موسيقى لو-فاي، بظبط الصوت -14 LUFS وـ Voice-Matching.",
+      "expected_output": "Working ffmpeg filtergraph + RTL Cairo ExtraBold ASS caption template matching STYLE.md: de-reverb/EQ/loudness match between AI Act 1 and live-action Act 2, 0.4s music crossfade, sidechaincompress 18-22dB ducking with 500Hz-3kHz EQ cut, loudnorm -14 LUFS / -1 dBTP, Deep Navy outlined no-box RTL pop-in captions in Y=70-75% safe zone, and check_edit_style.py command.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "راجع فكرة الريل دي: يبدأ بلوجو العيادة 4 ثواني و'أهلاً بيكم في حلقة جديدة'، الكابشن 4 سطور صغيرة تحت خالص جوه صندوق أسود، والعيادة مصورة بإضاءة صفرا ضلمة والموسيقى عالية قد صوتي.",
+      "expected_output": "Targeted critique flagging every STYLE.md violation (slow logo/greeting hook, bottom-HUD 4-line boxy captions, dark yellow clinic lighting breaking daylight luma harmony, loud music killing intelligibility) with concrete rewritten Egyptian Hybrid replacements.",
+      "files": []
+    }
+  ]
+}

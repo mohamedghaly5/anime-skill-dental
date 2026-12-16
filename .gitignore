@@ -1,0 +1,30 @@
+# Personal / local notes & source links (kept local, never pushed)
+New Text Document.txt
+private/
+personal/
+.env
+.env.*
+
+# Media & render outputs
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+raw/
+renders/
+exports/
+footage/
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
